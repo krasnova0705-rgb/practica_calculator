@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Калькулятор</title>
+    <link rel="stylesheet" href="output.css">
+    <script defer src="script.js"></script>
+</head>
+<body class="bg-sky-100">
+    <header>
+        <h1>Калькулятор</h1>
+    </header>
+    <main>
+        <div class="w-[500px] mx-auto mt-[50px] bg-amber-50 text-center">
+            <h3 class="mb-[15px]">Посчитайте что-нибудь</h3>
+            <div class = "flex flex-col items-center">
+            <input class = "w-[300px] p-[10px] text-[18px] mb-[15px] border border-gray-400 bg-white" type="number" id="n1" placeholder="Введите первое число">
+                <div id="operation" class="flex justify-center gap-[10px] mb-[15px]">
+                    <button class = "w-[60px] h-[60px] text-[16px] hover:bg-teal-200 border border-gray-400 bg-white" id="p" value="+">+</button>
+                    <button class = "w-[60px] h-[60px] text-[16px] hover:bg-teal-200 border border-gray-400 bg-white" id="m" value="-">-</button>
+                    <button class = "w-[60px] h-[60px] text-[16px] hover:bg-teal-200 border border-gray-400 bg-white" id="y" value="*">*</button>
+                </div>
+            <input class = "w-[300px] p-[10px] text-[18px] mb-[15px] border border-gray-400 bg-white" type="number" id="n2" placeholder="Введите второе число">
+            <button class="w-[100px] h-[60px] text-[16px] hover:bg-teal-200 mb-[15px] border border-gray-400 bg-white" id="but">Вычислить</button>
+            <p id="res"></p>
+            </div>
+        </div>
+        
+        
+    </main>
+    <footer>
+        <p></p>
+    </footer>
+</body>
+</html>
